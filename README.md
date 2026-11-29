@@ -249,14 +249,11 @@ The project demonstrates a practical approach to automated waste collection, seg
 ## 🚀 Scope for Future Work
 
 - Improve AI identification accuracy using a larger and more diverse dataset.
-- Extend the system to identify additional recyclable materials.
-- Improve the waste sorting and collection mechanism.
-- Integrate cloud-based IoT monitoring and data analytics.
-- Add waste quantity measurement and collection statistics.
+- Can make other metal waste be compressed .
+- The  system  can  be  upgraded  to  identify  a  wider  range  of  recyclable  materials  using  advanced AI 
+technology.
 - Develop an improved plastic cutting and processing mechanism.
 - Use processed plastic for manufacturing useful products such as flower pots, pen stands, student desks, and other moulded products through suitable recycling processes.
-- Develop a larger-capacity machine for public use.
-- Implement improved safety mechanisms and fault detection.
 
 ---
 
