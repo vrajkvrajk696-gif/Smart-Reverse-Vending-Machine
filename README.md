@@ -139,11 +139,9 @@ AI-IoT-Smart-Reverse-Vending-Machine/
 7. Upload the program to the controller.
 8. Power on the system and test the waste identification, segregation, reward dispensing and plastic processing operations.
 
-## 👨‍🎓 Project Information
+## 👨‍🎓 Author Information
 
-**Project Title:** AI and IoT-Enabled Smart Reverse Vending Machine
-
-**Project Author:** Vivekanand Raju Keralli
+**Name:** Vivekanand Raju Keralli
 
 **College:** University B.D.T. College of Engineering, Davangere
 
