@@ -1,64 +1,748 @@
-<section id="gallery">
-  <h2>Project Gallery</h2>
-  <p>Different views of our RECYX Smart Reverse Vending Machine.</p>
+<!DOCTYPE html>
+<html lang="en">
 
-  <div class="gallery-container">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <figure>
-      <img src="images/frontview-display.jpeg"
-           alt="Front view showing the LCD display">
-      <figcaption>Front View – LCD Display</figcaption>
-    </figure>
-
-    <figure>
-      <img src="images/backview-circuit_connection.jpeg"
-           alt="Back view showing circuit connections">
-      <figcaption>Back View – Circuit Connections</figcaption>
-    </figure>
-
-    <figure>
-      <img src="images/sideview-reward_dispence.jpeg"
-           alt="Side view showing reward dispensing mechanism">
-      <figcaption>Side View – Reward Dispensing System</figcaption>
-    </figure>
-
-    <figure>
-      <img src="images/topview.jpeg"
-           alt="Top view of the project">
-      <figcaption>Top View – Project Structure</figcaption>
-    </figure>
-
-  </div>
-</section>
+<title>AI and IoT Smart Reverse Vending Machine</title>
 
 <style>
-#gallery {
-  padding: 40px 20px;
-  text-align: center;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    background: #f4f7f6;
+    color: #333;
+}
+
+/* Navigation */
+
+nav {
+    background: #12372a;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #a8ffb0;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #12372a, #1c8c55);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+header p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* Sections */
+
+section {
+    padding: 45px 8%;
+    background: white;
+    margin: 20px auto;
+    max-width: 1200px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #176b45;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #176b45;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #176b45;
+    margin: 15px 0;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Lists */
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #176b45;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f7f3;
+}
+
+/* Gallery */
+
 .gallery-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
 }
 
 .gallery-container figure {
-  margin: 0;
-  background: #f5f5f5;
-  border-radius: 12px;
-  overflow: hidden;
+    background: #f0f5f1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
 .gallery-container img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: #e9eee9;
+    display: block;
 }
 
 .gallery-container figcaption {
-  padding: 12px;
-  font-weight: bold;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
 }
+
+/* Cards */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #eef7f0;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #176b45;
+}
+
+/* Footer */
+
+footer {
+    background: #12372a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #a8ffb0;
+}
+
+/* Responsive */
+
+@media(max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    section {
+        padding: 30px 5%;
+        margin: 12px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+}
+
 </style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+<a href="#home">Home</a>
+<a href="#overview">Overview</a>
+<a href="#objectives">Objectives</a>
+<a href="#components">Components</a>
+<a href="#working">Working</a>
+<a href="#gallery">Gallery</a>
+<a href="#applications">Applications</a>
+<a href="#future">Future Scope</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+<!-- Home -->
+
+<header id="home">
+
+<h1>♻️ AI and IoT-Enabled Smart Reverse Vending Machine</h1>
+
+<p>
+An intelligent waste collection and segregation system
+that uses Artificial Intelligence and the ESP32 controller
+to identify plastic and metal waste. The system encourages
+proper waste disposal through an automatic reward mechanism
+and supports plastic waste processing.
+</p>
+
+</header>
+
+
+<!-- Project Overview -->
+
+<section id="overview">
+
+<h2>📌 Project Overview</h2>
+
+<p>
+The AI and IoT-Enabled Smart Reverse Vending Machine
+is designed to collect and segregate plastic bottles
+and metal cans at designated public locations.
+</p>
+
+<p>
+An AI camera identifies the type of waste inserted
+by the user. Based on the detected material, the ESP32
+controls the machine's operations and displays the
+system status on a 20×4 LCD.
+</p>
+
+<p>
+The system provides a chocolate reward for accepted
+waste items and uses a low-speed, high-torque motor
+to process plastic waste into smaller pieces for
+further recycling applications.
+</p>
+
+</section>
+
+
+<!-- Objectives -->
+
+<section id="objectives">
+
+<h2>🎯 Objectives</h2>
+
+<ul>
+<li>To promote proper disposal of plastic and metal waste.</li>
+<li>To identify waste materials using an AI-based camera.</li>
+<li>To automate the waste collection and segregation process.</li>
+<li>To encourage recycling through a reward-based mechanism.</li>
+<li>To reduce the volume of collected plastic waste through a cutting mechanism.</li>
+<li>To develop a smart and user-friendly waste management system.</li>
+</ul>
+
+</section>
+
+
+<!-- Key Features -->
+
+<section id="features">
+
+<h2>⚙️ Key Features</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>AI Identification</h3>
+<p>Identifies plastic and metal waste using an AI camera.</p>
+</div>
+
+<div class="card">
+<h3>Automatic Segregation</h3>
+<p>Separates accepted plastic and metal waste into collection sections.</p>
+</div>
+
+<div class="card">
+<h3>ESP32 Control</h3>
+<p>Controls the machine operations using an ESP32 controller.</p>
+</div>
+
+<div class="card">
+<h3>LCD Display</h3>
+<p>Displays material identification and system status.</p>
+</div>
+
+<div class="card">
+<h3>Reward System</h3>
+<p>Automatically dispenses a chocolate reward.</p>
+</div>
+
+<div class="card">
+<h3>Plastic Processing</h3>
+<p>Reduces plastic waste size using a motor-driven cutting mechanism.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Hardware Components -->
+
+<section id="components">
+
+<h2>🔧 Hardware Components</h2>
+
+<table>
+
+<tr>
+<th>Sl. No.</th>
+<th>Component</th>
+<th>Purpose</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>ESP32 Development Board</td>
+<td>Main control unit</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>DFRobot DFR1154 ESP32-S3 AI Camera V1.1</td>
+<td>AI-based waste identification</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>20×4 LCD Display</td>
+<td>Displays material and system status</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Servo Motor</td>
+<td>Automatic reward dispensing</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>L298N Motor Driver</td>
+<td>Controls the DC motor</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>Low-RPM High-Torque DC Motor</td>
+<td>Drives the plastic cutting mechanism</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Power Supply</td>
+<td>Provides electrical power</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>Connecting Wires</td>
+<td>Electrical connections</td>
+</tr>
+
+</table>
+
+</section>
+
+
+<!-- Software -->
+
+<section id="software">
+
+<h2>💻 Software and Technologies</h2>
+
+<ul>
+<li>Arduino IDE</li>
+<li>Embedded C / C++</li>
+<li>ESP32 Programming</li>
+<li>Artificial Intelligence (AI)</li>
+<li>Internet of Things (IoT)</li>
+<li>Image-Based Object Classification</li>
+</ul>
+
+</section>
+
+
+<!-- Working Principle -->
+
+<section id="working">
+
+<h2>🔄 Working Principle</h2>
+
+<ol>
+
+<li>
+<strong>Waste Insertion:</strong>
+The user inserts a plastic bottle or metal can into the machine.
+</li>
+
+<li>
+<strong>AI-Based Identification:</strong>
+The AI camera captures the object and identifies its material category.
+</li>
+
+<li>
+<strong>Controller Processing:</strong>
+The ESP32 receives the identification information and controls the corresponding operations.
+</li>
+
+<li>
+<strong>Display System:</strong>
+The 20×4 LCD displays the detected material and machine status.
+</li>
+
+<li>
+<strong>Waste Segregation:</strong>
+Accepted plastic and metal waste are directed to their respective collection sections.
+</li>
+
+<li>
+<strong>Reward Dispensing:</strong>
+The servo motor activates the reward dispensing mechanism and provides a chocolate to the user.
+</li>
+
+<li>
+<strong>Plastic Processing:</strong>
+The DC motor, controlled through the L298N motor driver, operates the plastic cutting mechanism to reduce the size of collected plastic waste.
+</li>
+
+</ol>
+
+</section>
+
+
+<!-- System Architecture -->
+
+<section id="architecture">
+
+<h2>🏗️ System Architecture</h2>
+
+<p>
+The system consists of the following major functional units:
+</p>
+
+<div class="card-container">
+
+<div class="card">AI-Based Waste Identification Unit</div>
+
+<div class="card">ESP32-Based Control Unit</div>
+
+<div class="card">LCD Display Unit</div>
+
+<div class="card">Waste Segregation and Collection Unit</div>
+
+<div class="card">Automatic Reward Dispensing Unit</div>
+
+<div class="card">Plastic Waste Processing Unit</div>
+
+</div>
+
+</section>
+
+
+<!-- Project Gallery -->
+
+<section id="gallery">
+
+<h2>📸 Project Gallery</h2>
+
+<p>
+Different views of our RECYX Smart Reverse Vending Machine.
+</p>
+
+<div class="gallery-container">
+
+<figure>
+
+<img src="images/frontview-display.jpeg"
+alt="Front view showing the LCD display">
+
+<figcaption>
+Front View – LCD Display
+</figcaption>
+
+</figure>
+
+
+<figure>
+
+<img src="images/backview-circuit_connection.jpeg"
+alt="Back view showing circuit connections">
+
+<figcaption>
+Back View – Circuit Connections
+</figcaption>
+
+</figure>
+
+
+<figure>
+
+<img src="images/sideview-reward_dispence.jpeg"
+alt="Side view showing reward dispensing mechanism">
+
+<figcaption>
+Side View – Reward Dispensing System
+</figcaption>
+
+</figure>
+
+
+<figure>
+
+<img src="images/topview.jpeg"
+alt="Top view of the project">
+
+<figcaption>
+Top View – Project Structure
+</figcaption>
+
+</figure>
+
+</div>
+
+</section>
+
+
+<!-- Applications -->
+
+<section id="applications">
+
+<h2>🌱 Applications</h2>
+
+<ul>
+<li>Public waste collection centres</li>
+<li>Educational institutions and universities</li>
+<li>Shopping malls and commercial buildings</li>
+<li>Railway stations and bus stations</li>
+<li>Smart city waste management systems</li>
+<li>Recycling and waste processing facilities</li>
+</ul>
+
+</section>
+
+
+<!-- Advantages -->
+
+<section id="advantages">
+
+<h2>✅ Advantages</h2>
+
+<ul>
+<li>Encourages proper waste disposal.</li>
+<li>Reduces manual waste identification.</li>
+<li>Automates waste collection and segregation.</li>
+<li>Provides incentives through a reward mechanism.</li>
+<li>Reduces the size of collected plastic waste.</li>
+<li>Promotes environmental awareness and recycling.</li>
+</ul>
+
+</section>
+
+
+<!-- Limitations -->
+
+<section id="limitations">
+
+<h2>⚠️ Limitations</h2>
+
+<ul>
+<li>AI identification performance depends on lighting and image quality.</li>
+<li>Different shapes and conditions of waste may affect classification.</li>
+<li>The cutting mechanism requires regular maintenance.</li>
+<li>Continuous operation requires a reliable power supply.</li>
+<li>The system has limitations in handling waste materials outside its trained categories.</li>
+</ul>
+
+</section>
+
+
+<!-- Future Scope -->
+
+<section id="future">
+
+<h2>🚀 Future Scope</h2>
+
+<ul>
+
+<li>Improve AI accuracy by training with a larger waste image dataset.</li>
+
+<li>Integrate cloud-based IoT monitoring for remote system supervision.</li>
+
+<li>Add additional sensors for improved waste detection.</li>
+
+<li>Develop a more efficient and automated waste sorting mechanism.</li>
+
+<li>Use processed plastic waste to manufacture useful products such as flower pots, pen stands and student desks through suitable recycling and moulding processes.</li>
+
+<li>Develop a larger-capacity system for public waste collection centres.</li>
+
+</ul>
+
+</section>
+
+
+<!-- How to Run -->
+
+<section id="run">
+
+<h2>🛠️ How to Run the Project</h2>
+
+<ol>
+
+<li>Download or clone this repository.</li>
+
+<li>Install the Arduino IDE.</li>
+
+<li>Configure the required ESP32 board support.</li>
+
+<li>Connect the hardware components according to the circuit diagram.</li>
+
+<li>Open the Arduino source code.</li>
+
+<li>Select the appropriate ESP32 board and COM port.</li>
+
+<li>Upload the program to the controller.</li>
+
+<li>Power on the system and test the waste identification, segregation, reward dispensing and plastic processing operations.</li>
+
+</ol>
+
+</section>
+
+
+<!-- Project Information -->
+
+<section id="contact">
+
+<h2>👨‍🎓 Project Information</h2>
+
+<p><strong>Project Title:</strong> AI and IoT-Enabled Smart Reverse Vending Machine</p>
+
+<p><strong>Project Author:</strong> Vivekanand Raju Keralli</p>
+
+<p><strong>College:</strong> University B.D.T. College of Engineering, Davangere</p>
+
+<p><strong>Phone:</strong> 7676496658</p>
+
+<p><strong>Email:</strong> keralliraju@gmail.com</p>
+
+<p><strong>Academic Year:</strong> 2026–2027</p>
+
+<h3>Author Contributions</h3>
+
+<ul>
+<li>Project Development</li>
+<li>Coding</li>
+<li>Hardware Implementation</li>
+<li>Sensor Integration</li>
+<li>System Testing</li>
+<li>Project Presentation</li>
+</ul>
+
+</section>
+
+
+<!-- Conclusion -->
+
+<section id="conclusion">
+
+<h2>📌 Conclusion</h2>
+
+<p>
+The AI and IoT-Enabled Smart Reverse Vending Machine
+provides an automated approach to plastic and metal
+waste collection and segregation.
+</p>
+
+<p>
+By combining AI-based material identification,
+ESP32-based control, automatic reward dispensing
+and plastic waste processing, the proposed system
+encourages responsible waste disposal and supports
+sustainable waste management practices.
+</p>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer>
+
+<h3>♻️ AI and IoT-Enabled Smart Reverse Vending Machine</h3>
+
+<p>Promoting Smart Waste Management and Sustainable Recycling.</p>
+
+<p>⭐ If you find this project useful, consider giving this repository a star!</p>
+
+<p>
+#ArtificialIntelligence
+#IoT
+#ESP32
+#SmartWasteManagement
+#ReverseVendingMachine
+#Recycling
+</p>
+
+<p>© 2026–2027 | Project Website</p>
+
+</footer>
+
+</body>
+</html>
